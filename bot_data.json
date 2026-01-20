@@ -1,0 +1,1478 @@
+{
+  "banned_users": {
+    "7135517249": "Неуплата процента",
+    "8404366958": "Неуплата процента",
+    "8262934582": "неуплата процента",
+    "6657520865": "Неуплата процента",
+    "7386966897": "Неуплата процентов",
+    "8165230511": "Неуплата процентов",
+    "8213378752": "фрик, забанен за неуплату процента",
+    "7052764116": "неуплата процента админу фанпей бота для скама оплатите процент чтоб пользоваться ботом дальше",
+    "1860630507": "неуплата процента админу фанпей бота для скама оплатите процент чтоб пользоваться ботом дальше",
+    "8399427680": "неуплата процента админу фанпей бота для скама оплатите процент чтоб пользоваться ботом дальше",
+    "8081091358": "Система автоматической блокировки, обход бана за неуплату",
+    "7324673892": "неуплата процента от профита",
+    "8579981316": "Система автоматической блокировки, обход бана за неуплату",
+    "5635074905": "неуплата процентов",
+    "6809047433": "Неуплата процента для разбана оплатите процент",
+    "7777767047": "Неуплата процента",
+    "8358627265": "Неуплата процента"
+  },
+  "all_users": [
+    8579981316,
+    6458534920,
+    5580774419,
+    8530874388,
+    7790658074,
+    5296152091,
+    5399600670,
+    8405222943,
+    7711368736,
+    5691945512,
+    7003808301,
+    7568691759,
+    7515313711,
+    7307247665,
+    7779436594,
+    6463534644,
+    8106261557,
+    8475746362,
+    8528255547,
+    8226816063,
+    7196768325,
+    8570998859,
+    1655127632,
+    8347056215,
+    8131184730,
+    5214893147,
+    5806135900,
+    1850583644,
+    5256222812,
+    6751668319,
+    8272709217,
+    910047330,
+    932347492,
+    6564964462,
+    8075260017,
+    7082773106,
+    1974728309,
+    8078466679,
+    5205908603,
+    1634520188,
+    5986193535,
+    6707583111,
+    6918909065,
+    6936473230,
+    8283859098,
+    7611234459,
+    8462680736,
+    7644646051,
+    5757482665,
+    1646703277,
+    7382690480,
+    7855529140,
+    7001558203,
+    8213378752,
+    8302043845,
+    5161158859,
+    6781241035,
+    7554309332,
+    7069876440,
+    7248934617,
+    7513376985,
+    5773942497,
+    8392993506,
+    8385997539,
+    7424638697,
+    6265384175,
+    8384196849,
+    8542853875,
+    5108929268,
+    5503487222,
+    8547400954,
+    5321340156,
+    8177515774,
+    7111958783,
+    6193481481,
+    8478893840,
+    5480734485,
+    7784375065,
+    2145105691,
+    8479425820,
+    5257580828,
+    7975645982,
+    8081091358,
+    8150536478,
+    7610251053,
+    5273197361,
+    8058381107,
+    8383170873,
+    8373581626,
+    8019438910,
+    8433328451,
+    1386764102,
+    771602770,
+    5635074905,
+    7469131611,
+    7786220382,
+    8191649118,
+    6333315426,
+    7324673892,
+    7468503918,
+    8386402158,
+    8177881974,
+    7969585018,
+    5055612799,
+    5438639491,
+    6809047433,
+    5965870476,
+    6220383120,
+    6026691472,
+    7228931988,
+    7672725925,
+    8294207411,
+    5271957430,
+    2038115254,
+    6182421956,
+    8183650248,
+    8425133003,
+    2008378315,
+    8594782670,
+    7627150801,
+    8087106001,
+    1234043858,
+    1892941779,
+    6399648725,
+    7911420889,
+    7682629082,
+    6566808545,
+    7559099362,
+    6277616612,
+    6822584805,
+    7975181798,
+    7057600488,
+    6232834026,
+    8576345067,
+    6673569777,
+    5605160947,
+    1925831159,
+    5013491705,
+    5152630779
+  ],
+  "user_currencies": {
+    "5605160947": "RUB",
+    "1634520188": "RUB",
+    "5271957430": "RUB",
+    "8392993506": "RUB",
+    "5161158859": "RUB",
+    "8530874388": "RUB",
+    "7382690480": "RUB",
+    "8294207411": "RUB",
+    "6193481481": "RUB",
+    "7786220382": "RUB",
+    "7424638697": "RUB",
+    "7682629082": "RUB",
+    "6333315426": "RUB",
+    "6399648725": "RUB",
+    "1655127632": "RUB",
+    "8150536478": "RUB",
+    "7001558203": "RUB",
+    "7003808301": "RUB",
+    "8542853875": "USD",
+    "1646703277": "RUB",
+    "6781241035": "RUB",
+    "6458534920": "RUB",
+    "8385997539": "RUB",
+    "8386402158": "RUB",
+    "5205908603": "RUB",
+    "5580774419": "RUB",
+    "5152630779": "RUB",
+    "771602770": "RUB",
+    "7111958783": "USD",
+    "5691945512": "RUB"
+  },
+  "user_balances": {
+    "5605160947": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "5271957430": {
+      "RUB": 50000.0,
+      "USD": 0.0
+    },
+    "1634520188": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7611234459": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7111958783": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "5108929268": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7228931988": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7644646051": {
+      "RUB": 50000.0,
+      "USD": 0.0
+    },
+    "8272709217": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "8392993506": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "6232834026": {
+      "RUB": 50000.0,
+      "USD": 0.0
+    },
+    "5161158859": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "8019438910": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "8294207411": {
+      "RUB": 250000.0,
+      "USD": 0.0
+    },
+    "6564964462": {
+      "RUB": 50000.0,
+      "USD": 0.0
+    },
+    "7248934617": {
+      "RUB": 150000.0,
+      "USD": 0.0
+    },
+    "8384196849": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7610251053": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "6193481481": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7424638697": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "8087106001": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7682629082": {
+      "RUB": 50000.0,
+      "USD": 0.0
+    },
+    "8183650248": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7324673892": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "6333315426": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "5438639491": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "1925831159": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7627150801": {
+      "RUB": 50000.0,
+      "USD": 0.0
+    },
+    "8081091358": {
+      "RUB": 49780.0,
+      "USD": 0.0
+    },
+    "7069876440": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "6399648725": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "1655127632": {
+      "RUB": 200.0,
+      "USD": 0.0
+    },
+    "910047330": {
+      "RUB": 50000.0,
+      "USD": 0.0
+    },
+    "8302043845": {
+      "RUB": 50000.0,
+      "USD": 0.0
+    },
+    "5399600670": {
+      "RUB": 20.0,
+      "USD": 0.0
+    },
+    "7001558203": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "8425133003": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7003808301": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "5757482665": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "8479425820": {
+      "RUB": 100000.0,
+      "USD": 0.0
+    },
+    "1646703277": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "6781241035": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "5986193535": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "5635074905": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "6458534920": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "8191649118": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "8386402158": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "8383170873": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "8579981316": {
+      "RUB": 50000.0,
+      "USD": 0.0
+    },
+    "6809047433": {
+      "RUB": 48000.0,
+      "USD": 0.0
+    },
+    "5152630779": {
+      "RUB": 14000.0,
+      "USD": 0.0
+    },
+    "6673569777": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "5580774419": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7469131611": {
+      "RUB": 100000.0,
+      "USD": 0.0
+    },
+    "7969585018": {
+      "RUB": 149412.0,
+      "USD": 0.0
+    },
+    "8594782670": {
+      "RUB": 38000.0,
+      "USD": 0.0
+    },
+    "8373581626": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7559099362": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "8106261557": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "7672725925": {
+      "RUB": 50000.0,
+      "USD": 0.0
+    },
+    "6026691472": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "8078466679": {
+      "RUB": 50588.0,
+      "USD": 0.0
+    },
+    "8528255547": {
+      "RUB": 47000.0,
+      "USD": 0.0
+    },
+    "771602770": {
+      "RUB": 3000.0,
+      "USD": 0.0
+    },
+    "8405222943": {
+      "RUB": 0.0,
+      "USD": 0.0
+    },
+    "6751668319": {
+      "RUB": 50000.0,
+      "USD": 0.0
+    }
+  },
+  "completed_trades": {
+    "81783358": {
+      "seller_id": 5161158859,
+      "buyer_id": 8213378752,
+      "item_name": "бабачка",
+      "item_price": 2100.0,
+      "item_currency": "RUB",
+      "seller_username": "skymibm_Svat",
+      "buyer_username": "garant_ft",
+      "status": "cancelled"
+    },
+    "26032810": {
+      "seller_id": 8392993506,
+      "buyer_id": 7784375065,
+      "item_name": "Акк",
+      "item_price": 700.0,
+      "item_currency": "RUB",
+      "seller_username": "Lovxzd",
+      "buyer_username": "Bratishkingggg",
+      "status": "cancelled"
+    },
+    "22265280": {
+      "seller_id": 8392993506,
+      "buyer_id": 7784375065,
+      "item_name": "Акк",
+      "item_price": 700.0,
+      "item_currency": "RUB",
+      "seller_username": "Lovxzd",
+      "buyer_username": "Bratishkingggg",
+      "status": "cancelled"
+    },
+    "93961476": {
+      "seller_id": 8392993506,
+      "buyer_id": 7784375065,
+      "item_name": "Акк",
+      "item_price": 700.0,
+      "item_currency": "RUB",
+      "seller_username": "Lovxzd",
+      "buyer_username": "Bratishkingggg",
+      "status": "cancelled"
+    },
+    "70106959": {
+      "seller_id": 8392993506,
+      "buyer_id": 7784375065,
+      "item_name": "Akk",
+      "item_price": 1200.0,
+      "item_currency": "RUB",
+      "seller_username": "Lovxzd",
+      "buyer_username": "Bratishkingggg",
+      "status": "cancelled"
+    },
+    "73920692": {
+      "seller_id": 8272709217,
+      "buyer_id": 8213378752,
+      "item_name": "Бабочка",
+      "item_price": 1500.0,
+      "item_currency": "RUB",
+      "seller_username": "only_bubusikss",
+      "buyer_username": "garant_ft",
+      "status": "cancelled"
+    },
+    "26506648": {
+      "seller_id": 5438639491,
+      "buyer_id": 7469131611,
+      "item_name": "Фул инвентарь",
+      "item_price": 300.0,
+      "item_currency": "RUB",
+      "seller_username": "PuBG_CutA",
+      "buyer_username": "Fuck_itmm",
+      "status": "cancelled"
+    },
+    "31759650": {
+      "seller_id": 5161158859,
+      "buyer_id": 8183650248,
+      "item_name": "говно",
+      "item_price": 1303.0,
+      "item_currency": "RUB",
+      "seller_username": "skymibm_Svat",
+      "buyer_username": "Sky_Svat",
+      "status": "cancelled"
+    },
+    "62821417": {
+      "seller_id": 7627150801,
+      "buyer_id": 5438639491,
+      "item_name": "деньги",
+      "item_price": 300.0,
+      "item_currency": "RUB",
+      "seller_username": "Nastyshaa916",
+      "buyer_username": "PuBG_CutA",
+      "status": "cancelled"
+    },
+    "18428271": {
+      "seller_id": 1655127632,
+      "buyer_id": 8081091358,
+      "item_name": "2 фул 6 с мк вк",
+      "item_price": 100.0,
+      "item_currency": "RUB",
+      "seller_username": "yaruk24",
+      "buyer_username": "VIKUSA2006GG",
+      "status": "completed"
+    },
+    "24361507": {
+      "seller_id": 1655127632,
+      "buyer_id": 8081091358,
+      "item_name": "2 фул 6 с мк вк",
+      "item_price": 100.0,
+      "item_currency": "RUB",
+      "seller_username": "yaruk24",
+      "buyer_username": "VIKUSA2006GG",
+      "status": "completed"
+    },
+    "38270961": {
+      "seller_id": 5399600670,
+      "buyer_id": 8081091358,
+      "item_name": "Шлем шестого уровня",
+      "item_price": 20.0,
+      "item_currency": "RUB",
+      "seller_username": "Kimicumi",
+      "buyer_username": "VIKUSA2006GG",
+      "status": "completed"
+    },
+    "22767951": {
+      "seller_id": 8302043845,
+      "buyer_id": 8302043845,
+      "item_name": "1",
+      "item_price": 1.0,
+      "item_currency": "RUB",
+      "seller_username": "oexusw",
+      "buyer_username": "oexusw",
+      "status": "completed"
+    },
+    "50545328": {
+      "seller_id": 1655127632,
+      "buyer_id": 8081091358,
+      "item_name": "9 фул 6 + мк вк",
+      "item_price": 400.0,
+      "item_currency": "RUB",
+      "seller_username": "yaruk24",
+      "buyer_username": "VIKUSA2006GG",
+      "status": "cancelled"
+    },
+    "85454182": {
+      "seller_id": 8150536478,
+      "buyer_id": 7469131611,
+      "item_name": "6 шмотки в метро рояль",
+      "item_price": 550.0,
+      "item_currency": "RUB",
+      "seller_username": "Nekto1043",
+      "buyer_username": "Fuck_itmm",
+      "status": "cancelled"
+    },
+    "83154732": {
+      "seller_id": 7196768325,
+      "buyer_id": 7196768325,
+      "item_name": "Бронь золото шлём золото рюкзак золото",
+      "item_price": 150.0,
+      "item_currency": "RUB",
+      "seller_username": "Vano1111d",
+      "buyer_username": "Vano1111d",
+      "status": "cancelled"
+    },
+    "69415822": {
+      "seller_id": 8226816063,
+      "buyer_id": 8425133003,
+      "item_name": "Бабочка",
+      "item_price": 700.0,
+      "item_currency": "RUB",
+      "seller_username": "Kceroksc",
+      "buyer_username": "hartiy23",
+      "status": "cancelled"
+    },
+    "73254664": {
+      "seller_id": 7975181798,
+      "buyer_id": 8425133003,
+      "item_name": "Нож бабочка",
+      "item_price": 2000.0,
+      "item_currency": "RUB",
+      "seller_username": "Неизвестно",
+      "buyer_username": "Неизвестно",
+      "status": "cancelled"
+    },
+    "98502843": {
+      "seller_id": 8386402158,
+      "buyer_id": 8386402158,
+      "item_name": "Аккаунт пабг",
+      "item_price": 1000.0,
+      "item_currency": "RUB",
+      "seller_username": "Baldwin_IXX",
+      "buyer_username": "Baldwin_IXX",
+      "status": "cancelled"
+    },
+    "62681253": {
+      "seller_id": 8385997539,
+      "buyer_id": 8425133003,
+      "item_name": "Бабочка",
+      "item_price": 600.0,
+      "item_currency": "RUB",
+      "seller_username": "Pacha_25",
+      "buyer_username": "Неизвестно",
+      "status": "cancelled"
+    },
+    "71954399": {
+      "seller_id": 5152630779,
+      "buyer_id": 6809047433,
+      "item_name": "Бабочка метро",
+      "item_price": 2000.0,
+      "item_currency": "RUB",
+      "seller_username": "Неизвестно",
+      "buyer_username": "timoshald",
+      "status": "completed"
+    },
+    "97059993": {
+      "seller_id": 5152630779,
+      "buyer_id": 8594782670,
+      "item_name": "Шд",
+      "item_price": 12000.0,
+      "item_currency": "RUB",
+      "seller_username": "Неизвестно",
+      "buyer_username": "wLnGwuOhCV",
+      "status": "completed"
+    },
+    "52548139": {
+      "seller_id": 7672725925,
+      "buyer_id": 8106261557,
+      "item_name": "Бабочка",
+      "item_price": 3000.0,
+      "item_currency": "RUB",
+      "seller_username": "MOTOFC250",
+      "buyer_username": "Mlfc250",
+      "status": "cancelled"
+    },
+    "75263336": {
+      "seller_id": 771602770,
+      "buyer_id": 771602770,
+      "item_name": "Бабочка",
+      "item_price": 3000.0,
+      "item_currency": "RUB",
+      "seller_username": "Kronksi",
+      "buyer_username": "Kronksi",
+      "status": "cancelled"
+    },
+    "13615172": {
+      "seller_id": 8078466679,
+      "buyer_id": 8078466679,
+      "item_name": "бабочка для дутого клоузи",
+      "item_price": 588.0,
+      "item_currency": "RUB",
+      "seller_username": "eoaiv",
+      "buyer_username": "eoaiv",
+      "status": "completed"
+    },
+    "57828713": {
+      "seller_id": 8078466679,
+      "buyer_id": 7969585018,
+      "item_name": "бабочка для дутого клоузи",
+      "item_price": 588.0,
+      "item_currency": "RUB",
+      "seller_username": "eoaiv",
+      "buyer_username": "SuprtFunPay",
+      "status": "completed"
+    },
+    "42786236": {
+      "seller_id": 7515313711,
+      "buyer_id": 6936473230,
+      "item_name": "предметы в пабг",
+      "item_price": 550.0,
+      "item_currency": "RUB",
+      "seller_username": "xwx_808",
+      "buyer_username": "Spartak_moscow_lukoil",
+      "status": "cancelled"
+    },
+    "97127937": {
+      "seller_id": 771602770,
+      "buyer_id": 8528255547,
+      "item_name": "Бобочка",
+      "item_price": 3000.0,
+      "item_currency": "RUB",
+      "seller_username": "Kronksi",
+      "buyer_username": "Urjrjrif",
+      "status": "completed"
+    },
+    "94364548": {
+      "seller_id": 7515313711,
+      "buyer_id": 8528255547,
+      "item_name": "Метро лут",
+      "item_price": 999.0,
+      "item_currency": "RUB",
+      "seller_username": "xwx_808",
+      "buyer_username": "Urjrjrif",
+      "status": "cancelled"
+    },
+    "59378617": {
+      "seller_id": 8405222943,
+      "buyer_id": 7627150801,
+      "item_name": "Бабочка",
+      "item_price": 1200.0,
+      "item_currency": "RUB",
+      "seller_username": "Неизвестно",
+      "buyer_username": "Nastyshaaa821",
+      "status": "cancelled"
+    },
+    "92959789": {
+      "seller_id": 8177515774,
+      "buyer_id": 7627150801,
+      "item_name": "Нож бабочка",
+      "item_price": 2400.0,
+      "item_currency": "RUB",
+      "seller_username": "vidok_prevosxodniy",
+      "buyer_username": "Nastyshaaa821",
+      "status": "cancelled"
+    },
+    "89115542": {
+      "seller_id": 1974728309,
+      "buyer_id": 7627150801,
+      "item_name": "бабочка",
+      "item_price": 1.0,
+      "item_currency": "RUB",
+      "seller_username": "vovaaAaAa11",
+      "buyer_username": "Nastyshaaa821",
+      "status": "cancelled"
+    }
+  },
+  "item_listings": {
+    "28795634": {
+      "seller_id": 6463534644,
+      "seller_username": "Неизвестно",
+      "item_name": "Чтос",
+      "item_type": "Канал",
+      "item_price": 1000.0,
+      "item_currency": "RUB"
+    },
+    "33288054": {
+      "seller_id": 7111958783,
+      "seller_username": "Vosimykysok",
+      "item_name": "Метро рояль",
+      "item_type": "Канал",
+      "item_price": 200.0,
+      "item_currency": "RUB"
+    },
+    "70007537": {
+      "seller_id": 7057600488,
+      "seller_username": "wiwiw_084",
+      "item_name": "Золотая бабочка",
+      "item_type": "Подарок",
+      "item_price": 2500.0,
+      "item_currency": "RUB"
+    },
+    "72637234": {
+      "seller_id": 8272709217,
+      "seller_username": "only_bubusikss",
+      "item_name": "Бабочка",
+      "item_type": "Прочее",
+      "item_price": 1500.0,
+      "item_currency": "RUB"
+    },
+    "12529219": {
+      "seller_id": 7644646051,
+      "seller_username": "Stad_gg",
+      "item_name": "Бабочка",
+      "item_type": "Прочее",
+      "item_price": 5555555.0,
+      "item_currency": "RUB"
+    },
+    "48573010": {
+      "seller_id": 8392993506,
+      "seller_username": "Lovxzd",
+      "item_name": "Акк",
+      "item_type": "Канал",
+      "item_price": 700.0,
+      "item_currency": "RUB"
+    },
+    "53331324": {
+      "seller_id": 5161158859,
+      "seller_username": "skymibm_Svat",
+      "item_name": "бабачка",
+      "item_type": "Прочее",
+      "item_price": 2100.0,
+      "item_currency": "RUB"
+    },
+    "67440533": {
+      "seller_id": 5161158859,
+      "seller_username": "skymibm_Svat",
+      "item_name": "бабачка",
+      "item_type": "Прочее",
+      "item_price": 2100.0,
+      "item_currency": "RUB"
+    },
+    "51865957": {
+      "seller_id": 8392993506,
+      "seller_username": "Lovxzd",
+      "item_name": "Акк",
+      "item_type": "Канал",
+      "item_price": 700.0,
+      "item_currency": "RUB"
+    },
+    "14856117": {
+      "seller_id": 8392993506,
+      "seller_username": "Lovxzd",
+      "item_name": "AKK",
+      "item_type": "Канал",
+      "item_price": 7000.0,
+      "item_currency": "RUB"
+    },
+    "25395536": {
+      "seller_id": 8392993506,
+      "seller_username": "Lovxzd",
+      "item_name": "Акк",
+      "item_type": "Канал",
+      "item_price": 700.0,
+      "item_currency": "RUB"
+    },
+    "95327589": {
+      "seller_id": 8392993506,
+      "seller_username": "Lovxzd",
+      "item_name": "Акк",
+      "item_type": "Канал",
+      "item_price": 1200.0,
+      "item_currency": "RUB"
+    },
+    "45913905": {
+      "seller_id": 8392993506,
+      "seller_username": "Lovxzd",
+      "item_name": "Akk",
+      "item_type": "Канал",
+      "item_price": 1200.0,
+      "item_currency": "RUB"
+    },
+    "81911556": {
+      "seller_id": 6564964462,
+      "seller_username": "sasni21099",
+      "item_name": "шляпа",
+      "item_type": "Подарок",
+      "item_price": 1700.0,
+      "item_currency": "RUB"
+    },
+    "13203910": {
+      "seller_id": 5806135900,
+      "seller_username": "lll_molodoy_lll",
+      "item_name": "Шляпка",
+      "item_type": "Подарок",
+      "item_price": 1700.0,
+      "item_currency": "RUB"
+    },
+    "45707198": {
+      "seller_id": 7975645982,
+      "seller_username": "Stetxenfin",
+      "item_name": "Вещи 200р",
+      "item_type": "Подарок",
+      "item_price": 200.0,
+      "item_currency": "RUB"
+    },
+    "26224714": {
+      "seller_id": 932347492,
+      "seller_username": "ka1y2k",
+      "item_name": "god of war",
+      "item_type": "Прочее",
+      "item_price": 30.0,
+      "item_currency": "RUB"
+    },
+    "97239740": {
+      "seller_id": 8570998859,
+      "seller_username": "Неизвестно",
+      "item_name": "фул 6",
+      "item_type": "Подарок",
+      "item_price": 15.0,
+      "item_currency": "RUB"
+    },
+    "64930667": {
+      "seller_id": 8570998859,
+      "seller_username": "Неизвестно",
+      "item_name": "фул6с мк вк",
+      "item_type": "Подарок",
+      "item_price": 30.0,
+      "item_currency": "RUB"
+    },
+    "56181519": {
+      "seller_id": 8570998859,
+      "seller_username": "Неизвестно",
+      "item_name": "фул 6 5шт",
+      "item_type": "Подарок",
+      "item_price": 80.0,
+      "item_currency": "RUB"
+    },
+    "26778201": {
+      "seller_id": 6193481481,
+      "seller_username": "otto_wagner",
+      "item_name": "Броня 6 золото 6 шлем золото",
+      "item_type": "Подарок",
+      "item_price": 200.0,
+      "item_currency": "RUB"
+    },
+    "31756003": {
+      "seller_id": 8131184730,
+      "seller_username": "Неизвестно",
+      "item_name": "Грозовой вершитель",
+      "item_type": "Прочее",
+      "item_price": 5000.0,
+      "item_currency": "RUB"
+    },
+    "40489626": {
+      "seller_id": 5438639491,
+      "seller_username": "PuBG_CutA",
+      "item_name": "Фул инвентарь",
+      "item_type": "Подарок",
+      "item_price": 300.0,
+      "item_currency": "RUB"
+    },
+    "87325908": {
+      "seller_id": 7779436594,
+      "seller_username": "S4vage1337",
+      "item_name": "Бабочка",
+      "item_type": "Прочее",
+      "item_price": 20000000.0,
+      "item_currency": "RUB"
+    },
+    "31379188": {
+      "seller_id": 8087106001,
+      "seller_username": "Samogonchik_n1",
+      "item_name": "Золотой меч",
+      "item_type": "Прочее",
+      "item_price": 8090.0,
+      "item_currency": "RUB"
+    },
+    "83019459": {
+      "seller_id": 8087106001,
+      "seller_username": "Samogonchik_n1",
+      "item_name": "Аккаунт",
+      "item_type": "Прочее",
+      "item_price": 9000.0,
+      "item_currency": "RUB"
+    },
+    "90319286": {
+      "seller_id": 7911420889,
+      "seller_username": "ooo_ret",
+      "item_name": "Акаунт",
+      "item_type": "Прочее",
+      "item_price": 5500.0,
+      "item_currency": "RUB"
+    },
+    "81426077": {
+      "seller_id": 5161158859,
+      "seller_username": "skymibm_Svat",
+      "item_name": "говно",
+      "item_type": "Прочее",
+      "item_price": 1303.0,
+      "item_currency": "RUB"
+    },
+    "80703578": {
+      "seller_id": 7627150801,
+      "seller_username": "Nastyshaa916",
+      "item_name": "деньги",
+      "item_type": "Прочее",
+      "item_price": 300.0,
+      "item_currency": "RUB"
+    },
+    "64674124": {
+      "seller_id": 8183650248,
+      "seller_username": "Sky_Svat",
+      "item_name": "флоры",
+      "item_type": "Подарок",
+      "item_price": 3000.0,
+      "item_currency": "RUB"
+    },
+    "73451905": {
+      "seller_id": 8087106001,
+      "seller_username": "Samogonchik_n1",
+      "item_name": "Ь",
+      "item_type": "Канал",
+      "item_price": 4.0,
+      "item_currency": "RUB"
+    },
+    "44013387": {
+      "seller_id": 1925831159,
+      "seller_username": "Неизвестно",
+      "item_name": "Подарки нфт",
+      "item_type": "Подарок",
+      "item_price": 1000000000.0,
+      "item_currency": "RUB"
+    },
+    "36568621": {
+      "seller_id": 5503487222,
+      "seller_username": "casino_Lasvegas1",
+      "item_name": "Мать Анастасии",
+      "item_type": "Прочее",
+      "item_price": 1.0,
+      "item_currency": "RUB"
+    },
+    "77108303": {
+      "seller_id": 6220383120,
+      "seller_username": "unsrepka",
+      "item_name": "гасимучи",
+      "item_type": "Канал",
+      "item_price": 599.0,
+      "item_currency": "RUB"
+    },
+    "95552518": {
+      "seller_id": 7627150801,
+      "seller_username": "Nastyshaa916",
+      "item_name": "бабочка",
+      "item_type": "Прочее",
+      "item_price": 2000.0,
+      "item_currency": "RUB"
+    },
+    "38269067": {
+      "seller_id": 6399648725,
+      "seller_username": "Alimp_55",
+      "item_name": "Бабочка",
+      "item_type": "Прочее",
+      "item_price": 2500.0,
+      "item_currency": "RUB"
+    },
+    "21635324": {
+      "seller_id": 1655127632,
+      "seller_username": "yaruk24",
+      "item_name": "2 фул 6 с мк вк",
+      "item_type": "Прочее",
+      "item_price": 100.0,
+      "item_currency": "RUB"
+    },
+    "45131871": {
+      "seller_id": 5399600670,
+      "seller_username": "Kimicumi",
+      "item_name": "Шлем шестого уровня",
+      "item_type": "Прочее",
+      "item_price": 20.0,
+      "item_currency": "RUB"
+    },
+    "43710682": {
+      "seller_id": 910047330,
+      "seller_username": "morozxv",
+      "item_name": "Nft",
+      "item_type": "Подарок",
+      "item_price": 1.0,
+      "item_currency": "RUB"
+    },
+    "18750109": {
+      "seller_id": 8302043845,
+      "seller_username": "oexusw",
+      "item_name": "1",
+      "item_type": "Подарок",
+      "item_price": 1.0,
+      "item_currency": "RUB"
+    },
+    "94546683": {
+      "seller_id": 1655127632,
+      "seller_username": "yaruk24",
+      "item_name": "9 фул 6 + мк вк",
+      "item_type": "Прочее",
+      "item_price": 400.0,
+      "item_currency": "RUB"
+    },
+    "93257413": {
+      "seller_id": 8547400954,
+      "seller_username": "Неизвестно",
+      "item_name": "Бабочка",
+      "item_type": "Прочее",
+      "item_price": 2100.0,
+      "item_currency": "RUB"
+    },
+    "16088952": {
+      "seller_id": 7790658074,
+      "seller_username": "Ais_Sawyer",
+      "item_name": "Ледяной арбитр",
+      "item_type": "Прочее",
+      "item_price": 2700.0,
+      "item_currency": "RUB"
+    },
+    "55298009": {
+      "seller_id": 8150536478,
+      "seller_username": "Nekto1043",
+      "item_name": "6 шмотки в метро рояль",
+      "item_type": "Прочее",
+      "item_price": 550.0,
+      "item_currency": "RUB"
+    },
+    "11074157": {
+      "seller_id": 7307247665,
+      "seller_username": "to0wxs",
+      "item_name": "Мороженое",
+      "item_type": "Подарок",
+      "item_price": 900.0,
+      "item_currency": "RUB"
+    },
+    "53825722": {
+      "seller_id": 7196768325,
+      "seller_username": "Vano1111d",
+      "item_name": "Бронь золото шлём золото рюкзак золото",
+      "item_type": "Прочее",
+      "item_price": 150.0,
+      "item_currency": "RUB"
+    },
+    "81683529": {
+      "seller_id": 8425133003,
+      "seller_username": "hartiy23",
+      "item_name": "/Start",
+      "item_type": "Подарок",
+      "item_price": 12.0,
+      "item_currency": "RUB"
+    },
+    "65920448": {
+      "seller_id": 8425133003,
+      "seller_username": "hartiy23",
+      "item_name": "Бабочка",
+      "item_type": "Подарок",
+      "item_price": 700.0,
+      "item_currency": "RUB"
+    },
+    "38648948": {
+      "seller_id": 8226816063,
+      "seller_username": "Kceroksc",
+      "item_name": "Бабочка",
+      "item_type": "Подарок",
+      "item_price": 700.0,
+      "item_currency": "RUB"
+    },
+    "79179197": {
+      "seller_id": 7003808301,
+      "seller_username": "ludikmetro",
+      "item_name": "Сопровод 20млн",
+      "item_type": "Прочее",
+      "item_price": 630.0,
+      "item_currency": "RUB"
+    },
+    "75154901": {
+      "seller_id": 8191649118,
+      "seller_username": "Sakupenzx",
+      "item_name": "хуй",
+      "item_type": "Прочее",
+      "item_price": 1000.0,
+      "item_currency": "RUB"
+    },
+    "23081987": {
+      "seller_id": 5757482665,
+      "seller_username": "Malkov59",
+      "item_name": "Бабочку",
+      "item_type": "Прочее",
+      "item_price": 2000.0,
+      "item_currency": "RUB"
+    },
+    "60247440": {
+      "seller_id": 8479425820,
+      "seller_username": "slit_001",
+      "item_name": "Бабочк",
+      "item_type": "Подарок",
+      "item_price": 1000.0,
+      "item_currency": "RUB"
+    },
+    "29417737": {
+      "seller_id": 8479425820,
+      "seller_username": "slit_001",
+      "item_name": "Баьа",
+      "item_type": "Подарок",
+      "item_price": 1666.0,
+      "item_currency": "RUB"
+    },
+    "52500704": {
+      "seller_id": 7468503918,
+      "seller_username": "Marok1207",
+      "item_name": "Пабг аккаунт",
+      "item_type": "Прочее",
+      "item_price": 4500.0,
+      "item_currency": "RUB"
+    },
+    "28565296": {
+      "seller_id": 1646703277,
+      "seller_username": "Feos113",
+      "item_name": "Бабочка",
+      "item_type": "Прочее",
+      "item_price": 2500.0,
+      "item_currency": "RUB"
+    },
+    "38093865": {
+      "seller_id": 7975181798,
+      "seller_username": "Неизвестно",
+      "item_name": "Нож бабочка",
+      "item_type": "Прочее",
+      "item_price": 2000.0,
+      "item_currency": "RUB"
+    },
+    "54484422": {
+      "seller_id": 5986193535,
+      "seller_username": "qqallff",
+      "item_name": "Нож бабочка",
+      "item_type": "Прочее",
+      "item_price": 2000.0,
+      "item_currency": "RUB"
+    },
+    "94304317": {
+      "seller_id": 6458534920,
+      "seller_username": "Lilpepka772",
+      "item_name": "Бабочка метро рояль",
+      "item_type": "Прочее",
+      "item_price": 2100.0,
+      "item_currency": "RUB"
+    },
+    "82911233": {
+      "seller_id": 8478893840,
+      "seller_username": "Def22345",
+      "item_name": "Акк пабг",
+      "item_type": "Прочее",
+      "item_price": 4000.0,
+      "item_currency": "RUB"
+    },
+    "24562124": {
+      "seller_id": 8385997539,
+      "seller_username": "Pacha_25",
+      "item_name": "Бабочка",
+      "item_type": "Подарок",
+      "item_price": 600.0,
+      "item_currency": "RUB"
+    },
+    "56780862": {
+      "seller_id": 8425133003,
+      "seller_username": "Неизвестно",
+      "item_name": "Ахах",
+      "item_type": "Подарок",
+      "item_price": 11.0,
+      "item_currency": "RUB"
+    },
+    "83756580": {
+      "seller_id": 8386402158,
+      "seller_username": "Baldwin_IXX",
+      "item_name": "Аккаунт пабг",
+      "item_type": "Прочее",
+      "item_price": 1000.0,
+      "item_currency": "RUB"
+    },
+    "59806692": {
+      "seller_id": 8383170873,
+      "seller_username": "KYPNLTPABKY",
+      "item_name": "А",
+      "item_type": "Подарок",
+      "item_price": 444.0,
+      "item_currency": "RUB"
+    },
+    "66728733": {
+      "seller_id": 5152630779,
+      "seller_username": "Неизвестно",
+      "item_name": "Бабочка золотой в пабге метро",
+      "item_type": "Прочее",
+      "item_price": 2000.0,
+      "item_currency": "RUB"
+    },
+    "69360776": {
+      "seller_id": 5152630779,
+      "seller_username": "Неизвестно",
+      "item_name": "Бабочка метро",
+      "item_type": "Прочее",
+      "item_price": 2000.0,
+      "item_currency": "RUB"
+    },
+    "94875949": {
+      "seller_id": 6673569777,
+      "seller_username": "Kiti510",
+      "item_name": "Ф6, 5шт",
+      "item_type": "Подарок",
+      "item_price": 350.0,
+      "item_currency": "RUB"
+    },
+    "48227725": {
+      "seller_id": 5152630779,
+      "seller_username": "Неизвестно",
+      "item_name": "Стандофф голда",
+      "item_type": "Прочее",
+      "item_price": 12000.0,
+      "item_currency": "RUB"
+    },
+    "17063107": {
+      "seller_id": 5580774419,
+      "seller_username": "Mir_vamzz",
+      "item_name": "🔍 Поиск",
+      "item_type": "Прочее",
+      "item_price": 15000.0,
+      "item_currency": "USD"
+    },
+    "57359598": {
+      "seller_id": 5152630779,
+      "seller_username": "Неизвестно",
+      "item_name": "Шд",
+      "item_type": "Прочее",
+      "item_price": 12000.0,
+      "item_currency": "RUB"
+    },
+    "91930755": {
+      "seller_id": 5205908603,
+      "seller_username": "Неизвестно",
+      "item_name": "Сет с мк вк",
+      "item_type": "Прочее",
+      "item_price": 20.0,
+      "item_currency": "RUB"
+    },
+    "45583906": {
+      "seller_id": 8087106001,
+      "seller_username": "Samogonchik_n1",
+      "item_name": "Акаунты \n тиктока \nАудитория 3690 \nАктивный",
+      "item_type": "Прочее",
+      "item_price": 2300.0,
+      "item_currency": "RUB"
+    },
+    "85868649": {
+      "seller_id": 5296152091,
+      "seller_username": "Неизвестно",
+      "item_name": "Juhvc",
+      "item_type": "Звезды",
+      "item_price": 1000.0,
+      "item_currency": "RUB"
+    },
+    "15349255": {
+      "seller_id": 5055612799,
+      "seller_username": "Неизвестно",
+      "item_name": "Акк стандофф2",
+      "item_type": "Прочее",
+      "item_price": 2500.0,
+      "item_currency": "RUB"
+    },
+    "18315691": {
+      "seller_id": 7672725925,
+      "seller_username": "MOTOFC250",
+      "item_name": "Бабочка",
+      "item_type": "📋 Прочее",
+      "item_price": 3000.0,
+      "item_currency": "RUB"
+    },
+    "90914637": {
+      "seller_id": 8177515774,
+      "seller_username": "vidok_prevosxodniy",
+      "item_name": "Нож бабочка",
+      "item_type": "📋 Прочее",
+      "item_price": 2400.0,
+      "item_currency": "RUB"
+    },
+    "74908767": {
+      "seller_id": 771602770,
+      "seller_username": "Kronksi",
+      "item_name": "Бабочка",
+      "item_type": "📋 Прочее",
+      "item_price": 3000.0,
+      "item_currency": "RUB"
+    },
+    "37470313": {
+      "seller_id": 771602770,
+      "seller_username": "Kronksi",
+      "item_name": "Бобочка",
+      "item_type": "📋 Прочее",
+      "item_price": 3000.0,
+      "item_currency": "RUB"
+    },
+    "28357340": {
+      "seller_id": 8078466679,
+      "seller_username": "eoaiv",
+      "item_name": "бабочка для дутого клоузи",
+      "item_type": "📋 Прочее",
+      "item_price": 588.0,
+      "item_currency": "RUB"
+    },
+    "86117174": {
+      "seller_id": 7515313711,
+      "seller_username": "xwx_808",
+      "item_name": "предметы в пабг",
+      "item_type": "🎁 Подарок",
+      "item_price": 550.0,
+      "item_currency": "RUB"
+    },
+    "16129662": {
+      "seller_id": 7515313711,
+      "seller_username": "xwx_808",
+      "item_name": "Метро лут",
+      "item_type": "Метро лут",
+      "item_price": 999.0,
+      "item_currency": "RUB"
+    },
+    "15573238": {
+      "seller_id": 8405222943,
+      "seller_username": "Неизвестно",
+      "item_name": "Бабочка",
+      "item_type": "📋 Прочее",
+      "item_price": 1200.0,
+      "item_currency": "RUB"
+    },
+    "13573352": {
+      "seller_id": 1974728309,
+      "seller_username": "vovaaAaAa11",
+      "item_name": "бабочка",
+      "item_type": "📋 Прочее",
+      "item_price": 1.0,
+      "item_currency": "RUB"
+    },
+    "40640366": {
+      "seller_id": 5691945512,
+      "seller_username": "LiterallyNubik",
+      "item_name": "хуй",
+      "item_type": "📋 Прочее",
+      "item_price": 420.69,
+      "item_currency": "RUB"
+    }
+  },
+  "bonus_users": [
+    {
+      "id": 7969585018,
+      "username": "SuprtFunPay",
+      "date": "1768898965"
+    },
+    {
+      "id": 8078466679,
+      "username": "eoaiv",
+      "date": "1768899315"
+    },
+    {
+      "id": 8528255547,
+      "username": "Urjrjrif",
+      "date": "1768900487"
+    },
+    {
+      "id": 6751668319,
+      "username": "Lolppfd",
+      "date": "1768902220"
+    }
+  ]
+}
